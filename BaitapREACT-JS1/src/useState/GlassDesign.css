@@ -1,0 +1,71 @@
+/* Background bao phủ toàn bộ trang */
+.glasses-wrapper {
+  background-image: url('./glassesImage/background.jpg'); /* Đảm bảo có ảnh này trong public */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.header-app {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Đặt kính lên mặt người mẫu */
+.glass-on-face {
+  position: absolute;
+  top: 25.5%; /* Tinh chỉnh số này để khớp với mắt người mẫu */
+  left: 50.3%;
+  transform: translateX(-50%);
+  width: 52%;
+  opacity: 0.85;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+/* Khung thông tin màu cam giống mẫu */
+.glass-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(255, 165, 0, 0.5); /* Cam trong suốt */
+  padding: 12px;
+  text-align: left;
+  z-index: 11;
+  min-height: 110px;
+}
+
+.glass-content .name {
+  color: #3b3bff; /* Màu xanh/tím giống mẫu */
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.glass-content .desc {
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* Khối trắng danh sách kính */
+.glasses-selection-box {
+  border-radius: 4px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.glass-item-icon {
+  border: 1px solid #ddd;
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.glass-item-icon:hover, .glass-item-icon.active {
+  border-color: #ff9f43;
+  box-shadow: 0 0 8px rgba(255, 159, 67, 0.6);
+  transform: scale(1.05);
+}
